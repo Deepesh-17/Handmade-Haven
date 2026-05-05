@@ -1,0 +1,14 @@
+{
+  "name": "handmade-haven",
+  "version": "1.0.0",
+  "description": "Pastel-themed MERN e-commerce platform for handmade crochet products",
+  "scripts": {
+    "dev": "concurrently \"cd server && npm run dev\" \"cd client && npm run dev\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
